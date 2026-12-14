@@ -1,4 +1,4 @@
-I research trading strategies in Python, mostly options, volatility and market microstructure. For every project I lock the rules before testing on held-back data, count realistic costs, and report what didn't work along with what did. All four projects use free data only.
+I research trading strategies in Python, mostly options, volatility and market microstructure. When I test a strategy, I lock the rules before running it on held-back data, count realistic costs, and report what didn't work along with what did. All four projects use free data only.
 
 - [Pricing, Hedging and Selling Volatility](https://github.com/jpocius17/volatility-pricing-hedging): I built the SPY volatility surface from raw quotes, measured the volatility risk premium from 1990 to 2026, broke hedged option P&L into theta and gamma, and stress-tested a short-vol rule out of sample.
 - [Making Markets in SPY Options](https://github.com/jpocius17/options-market-making-sim): a simulation of options market making on the real SPY surface, covering adverse selection, delta hedging, inventory skew, and why a stress-loss limit beat a gamma limit in a crash.
